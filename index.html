@@ -1,154 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sambidhan</title>
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="icon" href="logo.png" type="image/x-icon">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sandesh Poudel | Graphic Designer &amp; Content Manager, Nepal</title>
+<meta name="description" content="Sandesh Poudel is a graphic designer and content manager from Nepal. See his work and hire him.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <div class="loader">
-        <img src="logo.png" alt="Loading...">
-        <div class="dots"></div>
-    </div>
-    <header class="header">
-        <a href="#home" class="logo">Sambidhan
-            <span>Poudel</span></a>
+<div id="bar"></div>
+<header class="nav" id="nav"><div class="w">
+<a class="logo" href="#home" aria-label="Sandesh Poudel, home"><img class="mark" src="images/logo.png" alt="">Sandesh<i>.</i></a>
+<ul id="links"><li><a href="#home">Home</a></li><li><a href="#work">My Work</a></li><li><a href="#about">About Me</a></li></ul>
+<a class="btn" href="#contact">Hire me</a>
+</div></header>
 
-        <i class='bx bx-menu' id="menu-icon"></i>
+<section class="hero" id="home">
+<!-- MOVING BLURRED BACKGROUND: rows are built by js/main.js from the list of files in heroimages/ -->
+<div class="kinetic" id="kinetic" aria-hidden="true"></div>
+<div class="txt">
+<h1><span class="ln"><span>Designs that</span></span><span class="ln"><span>make people</span></span><span class="ln"><span>stop and <em class="hl">look.</em></span></span></h1>
+<p class="lead">I’m Sandesh, a graphic designer and content manager from Nepal. I design and run content for brands that want to be noticed.</p>
+<div class="cta"><a class="btn" href="#work">See my work</a><a class="btn o" href="#contact">Hire me</a></div>
+</div></section>
 
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#me">About</a>
-            <a href="#work">My Works</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<!-- CLIENTS: logo strip scrolls left to right. Add or remove <li> items in BOTH lists. -->
+<section class="clients" aria-label="Brands I have worked with"><div class="w"><p>Brands I’ve worked with</p></div>
+<div class="marquee"><ul class="track"><li><img src="images/client-nspl.png" alt="Nepal Street Premier League" loading="lazy"></li><li><img src="images/client-redpaltan.png" alt="Red Paltan Lumbini Lions" loading="lazy"></li><li><img src="images/client-kpl.png" alt="Koshi Pride League" loading="lazy"></li><li><img src="images/client-dhaka.png" alt="Dhaka Media and Management" loading="lazy"></li><li><img src="images/client-heats.png" alt="Birtamode Heats" loading="lazy"></li><li><img src="images/client-mayor.png" alt="Mayor Cup Itahari Super League" loading="lazy"></li><li><img src="images/client-ball.png" alt="Client logo" loading="lazy"></li><li><img src="images/client-nspl.png" alt="" loading="lazy"></li><li><img src="images/client-redpaltan.png" alt="" loading="lazy"></li><li><img src="images/client-kpl.png" alt="" loading="lazy"></li><li><img src="images/client-dhaka.png" alt="" loading="lazy"></li><li><img src="images/client-heats.png" alt="" loading="lazy"></li><li><img src="images/client-mayor.png" alt="" loading="lazy"></li><li><img src="images/client-ball.png" alt="" loading="lazy"></li></ul><ul class="track" aria-hidden="true"><li><img src="images/client-nspl.png" alt="" loading="lazy"></li><li><img src="images/client-redpaltan.png" alt="" loading="lazy"></li><li><img src="images/client-kpl.png" alt="" loading="lazy"></li><li><img src="images/client-dhaka.png" alt="" loading="lazy"></li><li><img src="images/client-heats.png" alt="" loading="lazy"></li><li><img src="images/client-mayor.png" alt="" loading="lazy"></li><li><img src="images/client-ball.png" alt="" loading="lazy"></li><li><img src="images/client-nspl.png" alt="" loading="lazy"></li><li><img src="images/client-redpaltan.png" alt="" loading="lazy"></li><li><img src="images/client-kpl.png" alt="" loading="lazy"></li><li><img src="images/client-dhaka.png" alt="" loading="lazy"></li><li><img src="images/client-heats.png" alt="" loading="lazy"></li><li><img src="images/client-mayor.png" alt="" loading="lazy"></li><li><img src="images/client-ball.png" alt="" loading="lazy"></li></ul></div></section>
 
-    <section class="home" id="home">
+<!-- WORK: images/work-1.jpg to work-9.jpg (1080x1350). Add or remove <button class="wk rv"> blocks as needed. -->
+<section id="work"><div class="w">
+<h2 class="rv">Featured designs.</h2>
+<p class="sub rv">A selection of recent work. Tap any design to see it larger.</p>
+<div class="grid" id="grid">
+<button class="wk rv"><img src="images/work-1.jpg" alt="Design 1" width="1080" height="1350" loading="lazy"></button>
+<button class="wk rv"><img src="images/work-2.jpg" alt="Design 2" width="1080" height="1350" loading="lazy"></button>
+<button class="wk rv"><img src="images/work-3.jpg" alt="Design 3" width="1080" height="1350" loading="lazy"></button>
+<button class="wk rv"><img src="images/work-4.jpg" alt="Design 4" width="1080" height="1350" loading="lazy"></button>
+<button class="wk rv"><img src="images/work-5.jpg" alt="Design 5" width="1080" height="1350" loading="lazy"></button>
+<button class="wk rv"><img src="images/work-6.jpg" alt="Design 6" width="1080" height="1350" loading="lazy"></button>
+<button class="wk rv"><img src="images/work-7.jpg" alt="Design 7" width="1080" height="1350" loading="lazy"></button>
+<button class="wk rv"><img src="images/work-8.jpg" alt="Design 8" width="1080" height="1350" loading="lazy"></button>
+<button class="wk rv"><img src="images/work-9.jpg" alt="Design 9" width="1080" height="1350" loading="lazy"></button>
+</div>
+<p class="more rv"><a class="btn o" href="https://www.behance.net/sandeshpoudel12" target="_blank" rel="noopener">View full portfolio on Behance</a></p>
+</div></section>
 
-        <div class="home-img">
-            <img src="san-m.webp" alt="">
-        </div>
+<section id="about"><div class="w ab">
+<div class="pic rv"><img src="images/profile.jpg" alt="Sandesh Poudel"></div>
+<div class="rv">
+<h2>Who am I?</h2>
+<p class="big">I’m Sandesh Poudel, a graphic designer and content manager from Nepal with around three years of experience.</p>
+<p>I worked as both designer and content manager for Red Paltan, and for Bhakundo during the 2026 World Cup. For my other clients, I work as a designer. Fast, high-volume campaigns taught me to design quickly without losing the idea behind the work.</p>
+<div class="nums"><div><b data-n="3" data-s="+">0</b><span>years designing</span></div><div><b data-n="2">0</b><span>seasons at Red Paltan</span></div><div><b data-n="1">0</b><span>World Cup with Bhakundo</span></div></div>
+</div></div></section>
 
-        <div class="home-content">
-            <h1>It's <span>Sambidhan</span></h1>
-            <h3 class="text-animation">
-                I'm a<span> </span>
-            </h3>
-            <p>I’m <b>Sambidhan (Sandesh) Poudel</B>, a creative Graphic Designer & Content Creator from Kapilvastu,
-                Nepal
-                Currently pursuing Bachelor in IT, while turning ideas into visuals, content, and designs that make
-                people stop scrolling.
-            </p>
+<section class="why"><div class="w">
+<p class="rv">If you only need someone to put text on a picture, <span class="m">I’m not the right fit.</span> If you want design and content planned around your audience, let’s talk.</p>
+<p class="s rv">I start with who you’re speaking to and what you want them to do, then I design.</p>
+</div></section>
 
-            <div class="social-icons">
-                <!-- <a href="https://www.youtube.com/channel/UC6w_HxM2IpQgnqhU7Y9w7ew" target="_blank"><i class='bx bxl-youtube'></i></a> -->
-                <a href="https://www.linkedin.com/in/Sambidhan-poudel" target="_blank"><i
-                        class='bx bxl-linkedin-square'></i></a>
-                <a href="https://www.instagram.com/sandeshhhh25/" target="_blank"><i class='bx bxl-instagram'></i></a>
-                <!-- <a href="https://www.facebook.com/namuna.poudel.7509"target="_blank"><i class='bx bxl-facebook-circle' ></i></a> -->
-                <!-- Email -->
-                <a href="mailto://sambidhanpoudel62@gmail.com"><i class='bx bx-envelope'></i></a>
+<section id="contact" style="padding-top:20px"><div class="w ct">
+<div class="rv">
+<h2>Want to hire me?</h2>
+<p class="sub" style="margin-bottom:0">Tell me what you need. I’ll reply on WhatsApp, usually within a day.</p>
+<div class="soc"><a href="https://www.behance.net/sandeshpoudel12" target="_blank" rel="noopener">Behance</a><a href="https://wa.me/9779847083529" target="_blank" rel="noopener">WhatsApp: +977 9847083529</a></div>
+</div>
+<form class="rv" id="f">
+<label>Your name<input name="n" required autocomplete="name"></label>
+<label>WhatsApp number<input name="p" required inputmode="tel" autocomplete="tel"></label>
+<label>Your brand or channel name<input name="b"></label>
+<label>What do you need?<select name="w" required><option value="">Choose one</option><option>Logo and branding</option><option>Social media posts</option><option>Poster or banner</option><option>Content management</option><option>Campaign content</option><option>Something else</option></select></label>
+<label>Message<textarea name="m" rows="4"></textarea></label>
+<button class="btn" type="submit">Send on WhatsApp</button>
+</form>
+</div></section>
+<footer><div class="w"><img class="mark f" src="images/logo.png" alt="">© 2026 Sandesh Poudel. All rights reserved.</div></footer>
 
-                <!-- WhatsApp -->
-                <a href="https://wa.me/9779847083529" target="_blank"><i class='bx bxl-whatsapp'></i></a>
-            </div>
-
-            <a href="mailto://sambidhanpoudel62@gmail.com" class="btn">Hire Me</a>
-        </div>
-    </section>
-
-    <section class="about" id="me">
-        <div class="about-content">
-            <h2 class="heading">About <span>Me</span></h2>
-            <h3 class="text-animation">
-                <span></span>
-            </h3>
-            <p>Sambidhan Poudel — IT student from Nepal, currently pursuing a Bachelor’s in IT at Patan Multiple Campus. Passionate about tech, Graphics Designing, Content Management, always learning, building, and leveling up.
-</p>
-            <a href="cv.pdf" class="btn">Download CV</a>
-        </div>
-        <div class="about-img">
-            <img src="san-b.png" alt="">
-        </div>
-    </section>
-
-    <section class="work" id="work">
-        <h2 class="heading">My <span>Works</span></h2>
-
-        <div class="work-marquee" id="work-marquee">
-            <div class="marquee-row row1" id="marquee-row1"></div>
-            <div class="marquee-row row2" id="marquee-row2"></div>
-        </div>
-
-        <p class="work-empty" id="work-empty" style="display:none;">Projects coming soon. Check back later!</p>
-
-        <div class="work-viewall">
-            <a href="mywork.html" class="btn">View All Projects</a>
-        </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <h2 class="heading">Contact <Span>Me</Span></h2>
-
-        <form action="#">
-            <div class="input-box">
-                <input type="text" placeholder="Full Name">
-                <input type="Email" placeholder="Email">
-            </div>
-            <div class="input-box">
-                <input type="tel" placeholder="phone Number">
-                <input type="text" placeholder="Subject">
-            </div>
-
-            <textarea name="" id="" cols="30" rows="5" placeholder="Your Message"></textarea>
-            <input type="submit" value="Send Message" class="btn">
-        </form>
-    </section>
-    <footer class="footer">
-
-        <div class="social">
-            <!-- <a href="https://www.youtube.com/channel/UC6w_HxM2IpQgnqhU7Y9w7ew" target="_blank"><i class='bx bxl-youtube'></i></a> -->
-            <a href="https://www.linkedin.com/in/sambidhan-poudel/" target="_blank"><i
-                    class='bx bxl-linkedin-square'></i></a>
-            <a href="https://www.instagram.com/sandeshhhh25/" target="_blank"><i class='bx bxl-instagram'></i></a>
-            <!-- <a href="https://www.facebook.com/namuna.poudel.7509"target="_blank"><i class='bx bxl-facebook-circle' ></i></a> -->
-            <!-- <a href="mailto://sambidhanpoudel62@gmail.com" target="_blank"><i class='bx bx-envelope' ></i></a> -->
-            <!-- Email -->
-            <a href="mailto://sambidhanpoudel62@gmail.com"><i class='bx bx-envelope'></i></a>
-
-            <!-- WhatsApp -->
-            <a href="https://wa.me/+9779847083529" target="_blank"><i class='bx bxl-whatsapp'></i></a>
-
-        </div>
-        <ul class="list">
-            <li>
-                <a href="#work">My Works</a>
-            </li>
-            <li>
-                <a href="#me">About Me</a>
-            </li>
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-        </ul>
-        <p class="copyright">
-            @ Sambidhan Poudel | All Rights Reserved
-        </p>
-    </footer>
-
-    <div class="lightbox-overlay" id="lightbox-overlay">
-        <span class="lightbox-close" id="lightbox-close">&times;</span>
-        <img src="" alt="" id="lightbox-img">
-    </div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Design preview"><button aria-label="Close" onclick="document.getElementById('lb').classList.remove('open')">×</button><img id="lbi" alt=""></div>
+<script src="js/main.js"></script>
 </body>
-<script src="script.js"></script>
-<script src="lightbox.js"></script>
-<script src="work.js"></script>
-
 </html>
